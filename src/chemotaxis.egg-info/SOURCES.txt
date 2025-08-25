@@ -1,0 +1,16 @@
+setup.py
+src/chemotaxis/Error_model_selection.py
+src/chemotaxis/__init__.py
+src/chemotaxis/ann_denoiser.py
+src/chemotaxis/custom_functions.py
+src/chemotaxis/generate_chemotaxis.py
+src/chemotaxis/generate_chemotaxis_derivatives.py
+src/chemotaxis/pinn_chemotaxis.py
+src/chemotaxis/prediction_functions.py
+src/chemotaxis/sindy_chemotaxis_model.py
+src/chemotaxis/surface_fitter.py
+src/chemotaxis.egg-info/PKG-INFO
+src/chemotaxis.egg-info/SOURCES.txt
+src/chemotaxis.egg-info/dependency_links.txt
+src/chemotaxis.egg-info/requires.txt
+src/chemotaxis.egg-info/top_level.txt
