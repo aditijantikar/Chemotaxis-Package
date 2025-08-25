@@ -6,12 +6,13 @@ You can view the detailed report here: [Chemotaxis Findings.pdf](https://github.
 
 
 How to Use the Package
+
 To run the code, please install the package and its dependencies from this repository.
 
 1. Installation
 From your terminal, navigate to the project's root directory and run the following command to install the package:
 
-pip install chemotaxis
+**pip install chemotaxis**
 
 2. Usage
 You can now import and run the modules directly from any Python script or notebook. The files should be run in the following order:
