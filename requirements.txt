@@ -8,5 +8,5 @@ pandas
 torch
 pysindy
 scikit-learn
-tensorflow
 keras
+tensorflow

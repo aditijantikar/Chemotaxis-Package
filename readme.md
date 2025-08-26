@@ -31,4 +31,4 @@ Run ANN Denoiser: run ann_denoiser.py
 
 Note: Some files (PINN and ANN-SINDy) are computationally intensive and may not run efficiently on a standard CPU. For those cases, running them on Google Colab is recommended.
 
--- Aditi Jantikar and Pavithra Ramesh
+--- Aditi Jantikar and Pavithra Ramesh

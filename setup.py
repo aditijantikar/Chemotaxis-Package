@@ -20,7 +20,7 @@ setup(
         'torch',
         'pysindy',
         'scikit-learn',
-        'tensorflow'
+        'tensorflow',
         'keras'
     ],
     classifiers=[
